@@ -1,0 +1,6 @@
+Lara Croft (ID: 1101): Score = 100, Grade = A
+Merliah Summers (ID: 1102): Score = 91, Grade = A
+Barbara Roberts (ID: 1103): Score = 100, Grade = A
+Roronoa Zoro (ID: 1104): Score = 47, Grade = F
+Clark Kent (ID: 1105): Score = 77, Grade = B
+Kiyotaka Ayanakoji (ID: 1106): Score = 50, Grade = D
