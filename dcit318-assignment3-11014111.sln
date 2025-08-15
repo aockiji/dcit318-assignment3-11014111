@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WarehouseInventoryManagemen
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GradingSystem", "GradingSystem\GradingSystem.csproj", "{A088C030-5679-4EC9-B691-AD7EB72F08B4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryRecordSystem", "InventoryRecordSystem\InventoryRecordSystem.csproj", "{2C3227EC-E8DE-4EE0-97B6-6B65DEC9C4EF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{A088C030-5679-4EC9-B691-AD7EB72F08B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A088C030-5679-4EC9-B691-AD7EB72F08B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A088C030-5679-4EC9-B691-AD7EB72F08B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2C3227EC-E8DE-4EE0-97B6-6B65DEC9C4EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C3227EC-E8DE-4EE0-97B6-6B65DEC9C4EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C3227EC-E8DE-4EE0-97B6-6B65DEC9C4EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C3227EC-E8DE-4EE0-97B6-6B65DEC9C4EF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
